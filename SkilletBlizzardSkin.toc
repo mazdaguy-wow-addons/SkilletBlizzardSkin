@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Skillet Blizzard Skin
+## IconTexture: Interface\AddOns\SkilletBlizzardSkin\media\icon
+## Notes: Gives Skillet's windows the look of Blizzard's own profession window: portrait frame with the profession icon, dark recipe list, profession art behind the recipe details, Blizzard skill bar. /sbskin to turn it off. Also closes Skillet when combat starts, and when the Professions pane is opened. A welcome window replaces that pane when no profession is open.
+## Version: @project-version@
+## Author: mazdaguy-dev
+## X-License: GPL-3.0-or-later
+## X-Website: https://github.com/mazdaguy-wow-addons/SkilletBlizzardSkin
+## X-Curse-Project-ID: 1861675
+## Dependencies: Skillet
+## SavedVariables: SkilletBlizzardSkinDB
+
+Skin.lua
+Combat.lua
+Welcome.lua
